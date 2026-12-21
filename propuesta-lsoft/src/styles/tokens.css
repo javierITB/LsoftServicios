@@ -1,0 +1,43 @@
+:root {
+  /* Papel arquitectónico táctil + azul cobalto tejido LSOFT + obsidiana técnica */
+  --paper: #f8f9fb;
+  --paper-alt: #eff2f6;
+  --paper-card: #ffffff;
+  --ink: #0e1520;
+  --ink-body: #525d6d;
+  --ink-muted: #768294;
+
+  /* Líneas punteadas de plano arquitectónico (estilo replay.ai) */
+  --rule: rgba(14, 21, 32, 0.13);
+  --rule-strong: rgba(14, 21, 32, 0.24);
+  --rule-dark: rgba(176, 208, 242, 0.16);
+
+  /* Azul Cobalto / Prusia Corporativo LSOFT */
+  --cobalt-deep: #072e5c;
+  --cobalt: #0a4488;
+  --cobalt-mid: #0b65c2;
+  --cobalt-bright: #169bd5;
+  --cyan: #00b7d8;
+  --teal: #15a388;
+
+  /* Obsidiana técnica para secciones de contraste */
+  --obsidian: #070b11;
+  --obsidian-card: #0e141f;
+  --obsidian-slab: #141d2b;
+
+  --danger: #b42318;
+
+  /* Familias tipográficas estilo replay.ai */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Geometría */
+  --frame-max: 1320px;
+  --gutter: clamp(18px, 3.6vw, 48px);
+
+  /* Curvas físicas */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-enter: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
